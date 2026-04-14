@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://marketer-H.github.io/easyspub-blog/sitemap.xml

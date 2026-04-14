@@ -1,0 +1,66 @@
+baseURL = "https://marketer-H.github.io/easyspub-blog/"
+languageCode = "ko"
+title = "이지스퍼블리싱 IT 블로그"
+theme = "PaperMod"
+defaultContentLanguage = "ko"
+hasCJKLanguage = true
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+[pagination]
+  pagerSize = 20
+
+[params]
+  author = "이지스퍼블리싱"
+  description = "Do it! 시리즈 출판사 이지스퍼블리싱의 IT 기술 블로그. 개발, AI, 데이터 분석 학습 콘텐츠를 제공합니다."
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+
+[params.homeInfoParams]
+  Title = "이지스퍼블리싱 IT 블로그"
+  Content = "개발·AI·데이터 분석을 쉽게 배우는 Do it! 시리즈 출판사의 기술 블로그입니다."
+
+[[params.socialIcons]]
+  name = "globe"
+  url = "https://www.easyspub.co.kr"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "홈"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    identifier = "categories"
+    name = "카테고리"
+    url = "/categories/"
+    weight = 2
+  [[menu.main]]
+    identifier = "tags"
+    name = "태그"
+    url = "/tags/"
+    weight = 3
+  [[menu.main]]
+    identifier = "search"
+    name = "검색"
+    url = "/search/"
+    weight = 4
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup.goldmark.renderer]
+  unsafe = true
